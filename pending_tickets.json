@@ -9907,5 +9907,34 @@
                 "score": "-"
             }
         ]
+    },
+    "2026-12-01": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **Leyton Orient vs Peterborough** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa Golsinyali: Not Listed\n",
+            "\u2022 **Huddersfield vs Stevenage** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa Golsinyali: Not Listed\n",
+            "\u2022 **Coventry vs Ipswich** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26a0\ufe0f Zulubet backed: 2\n  \u21b3 \u26aa WinDrawWin: Not Listed\n"
+        ],
+        "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKET** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Premium Slip (100% of Daily Stake)**\n\u2022 Leyton Orient vs Peterborough \u2794 1\n\u2022 Huddersfield vs Stevenage \u2794 1\n\u2022 Coventry vs Ipswich \u2794 1\n\ud83d\udd04 [RESERVE PICK]: Cambridge United vs Leicester \u2794 X\n",
+        "tickets": [
+            {
+                "match": "Leyton Orient vs Peterborough",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Huddersfield vs Stevenage",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Coventry vs Ipswich",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
