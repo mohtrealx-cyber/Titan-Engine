@@ -10158,5 +10158,27 @@
                 "score": "-"
             }
         ]
+    },
+    "2026-12-09": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **Liverpool vs Fc Porto** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Zulubet + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26a0\ufe0f SoccerVista backed: 2\n",
+            "\u2022 **Southampton vs Burnley** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Zulubet + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n"
+        ],
+        "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKET** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Premium Slip (100% of Daily Stake)**\n\u2022 Southampton vs Burnley \u2794 1\n\u2022 Liverpool vs Fc Porto \u2794 1\n\u2022 Ssd Palermo vs Cremonese \u2794 1\n\ud83d\udd04 [RESERVE PICK]: Catanzaro vs Virtus Entella \u2794 1\n",
+        "tickets": [
+            {
+                "match": "Liverpool vs Fc Porto",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Southampton vs Burnley",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
