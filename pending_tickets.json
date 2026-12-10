@@ -10180,5 +10180,69 @@
                 "score": "-"
             }
         ]
+    },
+    "2026-12-10": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **Az Alkmaar vs Sturm Graz** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26a0\ufe0f Zulubet backed: 2\n  \u21b3 \u26aa WinDrawWin: Not Listed\n",
+            "\u2022 **Marseille vs Celta Vigo** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26aa Statarea: Not Listed\n  \u21b3 \u26aa WinDrawWin: Not Listed\n",
+            "\u2022 **Rennes vs Dinamo Zagreb** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n",
+            "\u2022 **Trabzonspor vs Fk Jablonec** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa Golsinyali: Not Listed\n",
+            "\u2022 **Ac Milan vs Sunderland** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali + SoccerVista`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n",
+            "\u2022 **Bayer Leverkusen vs Be\u015fikta\u015f** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26a0\ufe0f SoccerVista backed: 2\n",
+            "\u2022 **Levski Sofia vs Lillestrom** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26a0\ufe0f SoccerVista backed: X\n",
+            "\u2022 **Red Bull Salzburg vs Sparta Praha** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n"
+        ],
+        "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKET** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Premium Slip (100% of Daily Stake)**\n\u2022 Ac Milan vs Sunderland \u2794 1\n\u2022 Marseille vs Celta Vigo \u2794 1\n\u2022 Rennes vs Dinamo Zagreb \u2794 1\n\ud83d\udd04 [RESERVE PICK]: Abu Qair Semad vs Smouha Sc \u2794 X\n",
+        "tickets": [
+            {
+                "match": "Az Alkmaar vs Sturm Graz",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Marseille vs Celta Vigo",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Rennes vs Dinamo Zagreb",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Trabzonspor vs Fk Jablonec",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Ac Milan vs Sunderland",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Bayer Leverkusen vs Be\u015fikta\u015f",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Levski Sofia vs Lillestrom",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Red Bull Salzburg vs Sparta Praha",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
