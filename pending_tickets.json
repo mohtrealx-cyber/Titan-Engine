@@ -10398,5 +10398,20 @@
                 "score": "-"
             }
         ]
+    },
+    "2026-12-20": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **Rayo Vallecano vs Malaga** \u2794 1\n  \u21b3 \u2705 Backed by: `Zulubet + Statarea + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n"
+        ],
+        "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKET** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Premium Slip (100% of Daily Stake)**\n\u2022 Rayo Vallecano vs Malaga \u2794 1\n\u2022 \u0130stanbulspor vs Sivasspor \u2794 1\n\u2022 Brighton vs Ipswich \u2794 1\n\ud83d\udd04 [RESERVE PICK]: Be\u015fikta\u015f vs Rizespor \u2794 1\n",
+        "tickets": [
+            {
+                "match": "Rayo Vallecano vs Malaga",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
