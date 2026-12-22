@@ -10425,5 +10425,20 @@
         ],
         "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKET** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Premium Slip (100% of Daily Stake)**\n\u2022 Chelsea vs Aston Villa \u2794 1\n\u2022 Cs Universitatea Craiova vs Otelul Galati \u2794 1\n\u2022 Trabzonspor vs Kocaelispor \u2794 1\n\ud83d\udd04 [RESERVE PICK]: Ham-Kam vs Kongsvinger \u2794 1\n",
         "tickets": []
+    },
+    "2026-12-22": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **Sporting Cp vs Estoril** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Zulubet + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n"
+        ],
+        "ai_optimized_message": "No high-conviction matches found today to safely build a ticket.",
+        "tickets": [
+            {
+                "match": "Sporting Cp vs Estoril",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
