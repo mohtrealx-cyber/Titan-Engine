@@ -10440,5 +10440,11 @@
                 "score": "-"
             }
         ]
+    },
+    "2026-12-23": {
+        "locked": true,
+        "agreed_matches": [],
+        "ai_optimized_message": null,
+        "tickets": []
     }
 }
