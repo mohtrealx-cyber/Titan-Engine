@@ -10537,5 +10537,41 @@
         ],
         "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKET** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Premium Slip (100% of Daily Stake)**\n\u2022 Al-Ittihad Jeddah vs Al-Taawon \u2794 1\n\u2022 Al Kholood vs Al Hazem \u2794 1\n\u2022 The New Saints vs Holywell Town \u2794 1\n",
         "tickets": []
+    },
+    "2027-01-01": {
+        "locked": true,
+        "agreed_matches": [
+            "\u2022 **West Brom vs Stoke City** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Zulubet + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n",
+            "\u2022 **Birmingham vs Portsmouth** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Zulubet + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n",
+            "\u2022 **Middlesbrough vs Preston** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Zulubet + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n",
+            "\u2022 **Norwich vs Lincoln** \u2794 1\n  \u21b3 \u2705 Backed by: `Statarea + Zulubet + Vitibet + Golsinyali`\n  \u21b3 \u26aa WinDrawWin: Not Listed\n  \u21b3 \u26aa SoccerVista: Not Listed\n"
+        ],
+        "ai_optimized_message": "\ud83e\udd16 **TITAN ALGORITHMIC TICKET** \ud83e\udd16\n\n\ud83d\udee1\ufe0f **Premium Slip (100% of Daily Stake)**\n\u2022 West Brom vs Stoke City \u2794 1\n\u2022 Birmingham vs Portsmouth \u2794 1\n\u2022 Middlesbrough vs Preston \u2794 1\n\ud83d\udd04 [RESERVE PICK]: Norwich vs Lincoln \u2794 1\n",
+        "tickets": [
+            {
+                "match": "West Brom vs Stoke City",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Birmingham vs Portsmouth",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Middlesbrough vs Preston",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            },
+            {
+                "match": "Norwich vs Lincoln",
+                "prediction": "1",
+                "status": "PENDING",
+                "score": "-"
+            }
+        ]
     }
 }
